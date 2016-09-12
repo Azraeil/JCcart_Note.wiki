@@ -2,7 +2,9 @@
 
 * [Step.1 環境設定](https://github.com/NickWarm/jccart/wiki/Step.1-%E7%92%B0%E5%A2%83%E8%A8%AD%E5%AE%9A)
 
+
 * [Step.2 路由設定](https://github.com/NickWarm/jccart/wiki/Step.2-%E8%B7%AF%E7%94%B1%E8%A8%AD%E5%AE%9A)
+
 
 * [Step.3 註冊系統與產品圖片](https://github.com/NickWarm/jccart/wiki/Step.3-%E8%A8%BB%E5%86%8A%E7%B3%BB%E7%B5%B1%E8%88%87%E7%94%A2%E5%93%81%E5%9C%96%E7%89%87)
 
@@ -13,6 +15,7 @@
 
 
 * [Step.6 登入頁面](https://github.com/NickWarm/jccart/wiki/Step.6-%E7%99%BB%E5%85%A5%E9%A0%81%E9%9D%A2)
+
 
 * [Step.7 首頁的頁面](https://github.com/NickWarm/jccart/wiki/Step.7-%E9%A6%96%E9%A0%81%E7%9A%84%E9%A0%81%E9%9D%A2)
 
@@ -32,5 +35,9 @@
 * [Step.12 類別的下拉選單](https://github.com/NickWarm/jccart/wiki/Step.12--%E9%A1%9E%E5%88%A5%E7%9A%84%E4%B8%8B%E6%8B%89%E9%81%B8%E5%96%AE)
 
 
-* []()
+* [Step.13 購物車的邏輯](https://github.com/NickWarm/jccart/wiki/Step.13-%E8%B3%BC%E7%89%A9%E8%BB%8A%E7%9A%84%E9%82%8F%E8%BC%AF)
+
+
+* [Step.14 重頭戲：購物車的AJAX
+](https://github.com/NickWarm/jccart/wiki/Step.14-%E9%87%8D%E9%A0%AD%E6%88%B2%EF%BC%9A%E8%B3%BC%E7%89%A9%E8%BB%8A%E7%9A%84AJAX)
 
