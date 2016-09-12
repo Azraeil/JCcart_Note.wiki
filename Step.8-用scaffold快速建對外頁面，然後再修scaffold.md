@@ -1,3 +1,5 @@
+### 把static砍掉，然後用scaffold快速建東西
+
 砍掉`app/controllers/statics_controller`
 
 fix `routes.rb`
