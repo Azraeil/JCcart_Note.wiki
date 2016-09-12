@@ -20,7 +20,7 @@
 * [Step.7 首頁的頁面](https://github.com/NickWarm/jccart/wiki/Step.7-%E9%A6%96%E9%A0%81%E7%9A%84%E9%A0%81%E9%9D%A2)
 
 
-* [Step.8 把static砍掉，然後用scaffold快速建東西](https://github.com/NickWarm/jccart/wiki/Step.8-%E6%8A%8Astatic%E7%A0%8D%E6%8E%89%EF%BC%8C%E7%84%B6%E5%BE%8C%E7%94%A8scaffold%E5%BF%AB%E9%80%9F%E5%BB%BA%E6%9D%B1%E8%A5%BF)
+* [Step.8 用scaffold快速建對外頁面，然後再修scaffold](https://github.com/NickWarm/jccart/wiki/Step.8-%E6%8A%8Astatic%E7%A0%8D%E6%8E%89%EF%BC%8C%E7%84%B6%E5%BE%8C%E7%94%A8scaffold%E5%BF%AB%E9%80%9F%E5%BB%BA%E6%9D%B1%E8%A5%BF)
 
 
 * [Step.9 開始修scaffold](https://github.com/NickWarm/jccart/wiki/Step.9-%E9%96%8B%E5%A7%8B%E4%BF%AEscaffold)
