@@ -74,7 +74,7 @@ gem 'paperclip'
 完整的code
 
 `config/routes.rb`
-```
+```rb
 Rails.application.routes.draw do
 
   resources :statics, :only => [:index]
@@ -102,13 +102,13 @@ end
 
 >public是給所有使用者
 
-```
+```rb
 resources :statics, :only => [:index]
 root "statics#index"
 ```
 
 **第一層：購物車**
-```
+```rb
 resources :items, :only => [:index, :show]
 ```
 
@@ -122,7 +122,7 @@ resources :items, :only => [:index, :show]
 
 一個系統在打時，建議從後面打到前面，所以我們先從管理介面`:admin`開始打
 
-```
+```rb
 namespace :dashboard do  #第二層
   resources :orders
 
