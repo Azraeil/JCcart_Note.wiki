@@ -211,6 +211,3 @@ create `app/views/statics/index.html.erb`，很簡單打個
 <h1>我是首頁</h1>
 ```
 然後重整`localhost:3000`測試登入登出畫面。
-
-
-# 由於JC準備把static砍掉，所以我們準備開新的branch
