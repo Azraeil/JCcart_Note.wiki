@@ -29,11 +29,11 @@ class ApplicationController < ActionController::Base
 
 這層叫dashboard，所以一開始打dashboard的namespace
 ```rb
-Dashboard:: < ActionController::Base
+Dashboard:: < ApplicationController
 ```
 再來是`dashboard_controller.rb`他的全名
 ```rb
-Dashboard::DashboardController < ActionController::Base
+Dashboard::DashboardController < ApplicationController
 ```
 
 接著我們去[devise GitHub](https://github.com/plataformatec/devise)，看到**Controller filters and helpers**，於是我們在`dashboard_controller.rb`加上
