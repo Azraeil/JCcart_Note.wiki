@@ -20,10 +20,10 @@
 * [Step.07 首頁的頁面](https://github.com/NickWarm/jccart/wiki/Step.7-%E9%A6%96%E9%A0%81%E7%9A%84%E9%A0%81%E9%9D%A2)
 
 
-* [Step.8 用scaffold快速建對外頁面](https://github.com/NickWarm/jccart/wiki/Step.8-%E7%94%A8scaffold%E5%BF%AB%E9%80%9F%E5%BB%BA%E5%B0%8D%E5%A4%96%E9%A0%81%E9%9D%A2)
+* [Step.08 用scaffold快速建對外頁面](https://github.com/NickWarm/jccart/wiki/Step.8-%E7%94%A8scaffold%E5%BF%AB%E9%80%9F%E5%BB%BA%E5%B0%8D%E5%A4%96%E9%A0%81%E9%9D%A2)
 
 
-* [Step.9 開始修scaffold](https://github.com/NickWarm/jccart/wiki/Step.9-%E9%96%8B%E5%A7%8B%E4%BF%AEscaffold)
+* [Step.09 開始修scaffold](https://github.com/NickWarm/jccart/wiki/Step.9-%E9%96%8B%E5%A7%8B%E4%BF%AEscaffold)
 
 
 * [Step.10 寫一支機器人塞亂數產品進去](https://github.com/NickWarm/jccart/wiki/Step.10-%E5%AF%AB%E4%B8%80%E6%94%AF%E6%A9%9F%E5%99%A8%E4%BA%BA%E5%A1%9E%E4%BA%82%E6%95%B8%E7%94%A2%E5%93%81%E9%80%B2%E5%8E%BB)
