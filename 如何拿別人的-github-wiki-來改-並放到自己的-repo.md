@@ -40,9 +40,9 @@ hint: See the 'Note about fast-forwards' in 'git push --help' for details.
 
 參考：https://github.com/doggy8088/Learn-Git-in-30-days/issues/31
 
-觀察 status 
-處理 conflict
-處理完後 commit
+觀察 status 。
+處理 conflict。
+處理完後 commit。
 最後：
 `git push -u origin master`
 Done.
